@@ -1,0 +1,15 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send matt brass 3D renders to Helena Brandt (started 2 days ago with a 5-day timeline) | Sofia Reyes | In 3 days |
+| Produce 3 prototypes in matt brass finish (updated yesterday with a 10-day timeline) | Thomas Petit | In 9 days |
+| Confirm exact globe quantity (1,500 for launch vs. +300 post-launch) so Aiko can book transport (started 2 days ago with a 6-day timeline) | You (Project Manager) | In 4 days |
+| Book transport for the glass globe delivery once quantity is confirmed | Aiko Nguyen | In 4 days |
+| Schedule and hold a call with Helena Brandt to reassure her and confirm launch quantities (1,500 at launch + 300 one week later) | You (Project Manager) | Within the next few days |
+| Send short, clear AUBE status update (progress, risks, recommendations) before the management committee | You (Project Manager) | In 3 days (before 9:00 AM) |
+| Confirm packaging file deadline and client approval requirement for the new logo (brand guidelines sent 2 days ago; logo changes in 12 days) | You (Project Manager) | Today |
+| Adapt AUBE packaging files with the new Bazar Betelgeuse logo once timeline/approval is confirmed | Sofia Reyes | Before the new logo rollout (in 10 days) |
+| Receive first delivery of 1,500 glass globes at the Light City site (updated 2 days ago with a 23-day timeline) | Santraginus Glass (Kofi Mensah) / Aiko Nguyen | In 21 days |
+| Assemble the initial 1,500 AUBE lamps (2 weeks required after globe delivery, leaving zero margin) | Thomas Petit | In 35 days |
+| Transport the 1,500 finished lamps to Bazar Betelgeuse warehouses (3 days required before launch) | Aiko Nguyen | In 38 days (ahead of the 42-day launch) |
+| Receive optional second delivery of 300 extra glass globes (1 week after initial delivery) | Santraginus Glass (Kofi Mensah) | In 28 days |
+| Assemble and ship the 300 additional AUBE lamps for post-launch delivery (1 week after launch, if approved by client) | Thomas Petit / Aiko Nguyen | In 49 days (1 week after launch) |

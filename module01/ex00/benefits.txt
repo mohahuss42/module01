@@ -1,0 +1,7 @@
+| Benefit | Organisation | Main conditions | Portal section |
+|---------|--------------|-----------------|----------------|
+| Work Mobility Pass | Galactic Housing Fund | Private company employee (at least 10 employees — Lumio has 40) moving for work/transfer of headquarters; moving to another planet (Ursa Minor Beta to Magrathea); apply **before** paying any moving costs. | §1 |
+| Towel Grant (interplanetary settling-in grant) | Galactic Mobility Office | Moving main residence to another planet (Magrathea); annual household income below €60,000; apply within 3 months of moving in. | §4 |
+| Moving costs deduction | Galactic Tax Administration | Employee moving due to a change in place of work; choose to deduct actual expenses instead of the standard 10% allowance (worth it only if actual expenses exceed the 10% allowance) and keep receipts. | §5 |
+| Employer contribution | Your employer (Lumio) | Employee affected by a transfer of headquarters; subject to the applicable company or collective agreement (check with HR). | §6 |
+```[cite: 2, 3]
